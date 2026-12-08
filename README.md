@@ -45,6 +45,7 @@ const luisFA: Profesional = {
     basesDeDatos: ["MongoDB", "Azure SQL", "PostgreSQL", "MySQL", "Oracle DB", "DynamoDB"],
     testing: ["Postman", "Playwright (E2E)", "Pruebas funcionales API REST", "Diseño de casos de prueba"],
     cloud: ["AWS", "Azure", "Google Cloud", "Oracle Cloud (OCI)", "Vercel", "Render"],
+    contenedores: ["Docker", "Docker Compose"],
     metodologías: ["ITIL v4"],
   },
 };
@@ -72,7 +73,7 @@ const filosofía = () => ({
 
 Proyecto que reúne lo que trabajo en el resto del portafolio. Simula un ecosistema de pagos inmediatos con llaves (directorios de llaves, pagos intra e inter-SPBVI, ISO 20022). Incluye una plataforma QA tipo Jira con casos REST/JSON ejecutables, desplegada en siete plataformas cloud.
 
-<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/playwright.svg" alt="Playwright" height="22"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22">
+<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/playwright.svg" alt="Playwright" height="22"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Vercel · Azure · AWS · Render · Neon · Oracle Cloud · MongoDB Atlas · [🔗 Demo](https://qalabspbvi-prod.vercel.app) · [📖 Arquitectura y detalle](https://github.com/lariasca1994/QALabSPBVI#arquitectura) · [📖 Manual](https://github.com/lariasca1994/QALabSPBVI/blob/main/docs/MANUAL.md)
 
@@ -90,7 +91,7 @@ Proyecto que reúne lo que trabajo en el resto del portafolio. Simula un ecosist
 
 Plataforma de operaciones TI de punta a punta: agentes para Windows y Android reportan la salud de computadores, tablets y celulares; las alertas sostenidas abren incidentes con prioridad, SLA y escalamiento N1 → N2 → N3, que se resuelven solos si la métrica se normaliza. Avisos por Telegram, chat de mesa de servicio en tiempo real, analítica ITIL, MFA y alta de equipos con código de un solo uso, que pueden hacer los técnicos N2 y N3. Los agentes no guardan secretos de la plataforma (solo una credencial de base limitada a sus métricas) y se actualizan solos desde GitHub Releases con verificación de huella.
 
-<img src="assets/tech/csharp.svg" alt="C#" height="22"> <img src="assets/tech/asp-net-core.svg" alt="ASP.NET Core" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22">
+<img src="assets/tech/csharp.svg" alt="C#" height="22"> <img src="assets/tech/asp-net-core.svg" alt="ASP.NET Core" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Vercel · Render · MongoDB Atlas · GitHub Releases · [🔗 Demo](https://syspulse.vercel.app) · [📖 Manual](https://github.com/lariasca1994/SysPulse/blob/main/docs/MANUAL.md)
 
@@ -108,7 +109,7 @@ Plataforma de operaciones TI de punta a punta: agentes para Windows y Android re
 
 El proyecto que integra todo el portafolio en un solo sistema: los expositores reservan y pagan su stand con QR, los visitantes compran su entrada y agendan citas de negocios, y el personal atiende tickets con SLA y vigila kioscos y torniquetes. Cuatro servicios con su propia base de datos que se avisan por eventos, verificación en dos pasos obligatoria con llaves de acceso y recuperación de contraseña, avisos por correo y Telegram a cada persona, procedimientos almacenados, datos de demostración coherentes entre las tres bases y despliegue continuo desde GitHub en cuatro nubes, con servicios que escalan a cero.
 
-<img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/spring-boot.svg" alt="Spring Boot" height="22"> <img src="assets/tech/asp-net-core.svg" alt="ASP.NET Core" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="22">
+<img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/spring-boot.svg" alt="Spring Boot" height="22"> <img src="assets/tech/asp-net-core.svg" alt="ASP.NET Core" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Vercel · Azure Container Apps · Google Cloud Run · AWS Lambda · Oracle Cloud · MongoDB Atlas · [🔗 Demo](https://exponexo-portal.vercel.app) · [📖 Manual](https://github.com/lariasca1994/exponexo/blob/main/docs/MANUAL.md)
 
@@ -134,7 +135,7 @@ El proyecto que integra todo el portafolio en un solo sistema: los expositores r
 
 Suite de pruebas E2E automatizada que corre de lunes a viernes a las 11:30 en GitHub Actions contra 13 proyectos desplegados de este portafolio (login fallido y flujo positivo), sube la evidencia (capturas) a Cloudinary y los resultados a DynamoDB, y envía un correo de resumen — con panel de evidencia en vivo. Se despliega sola en cada push con GitHub Actions (OIDC, sin llaves de AWS) y limpia cada semana la evidencia de más de 15 días.
 
-<img src="assets/tech/playwright.svg" alt="Playwright" height="22"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/dynamodb.svg" alt="DynamoDB" height="22"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="22">
+<img src="assets/tech/playwright.svg" alt="Playwright" height="22"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/dynamodb.svg" alt="DynamoDB" height="22"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ GitHub Actions + AWS CloudFront · [🔗 Ver panel](https://d4i3vsgw7xwmh.cloudfront.net)
 
@@ -178,7 +179,7 @@ Suite de validación automatizada para endpoints REST: pruebas de contrato, cód
 
 Dashboard de observabilidad que monitorea en tiempo real la disponibilidad y el tiempo de respuesta de los 12 proyectos desplegados de este portafolio.
 
-<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22">
+<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Render + Vercel · [🔗 Demo](https://frontend-nine-topaz-99.vercel.app) · [📖 Manual](https://github.com/lariasca1994/portafolio-status/blob/main/docs/MANUAL.md)
 
@@ -189,7 +190,7 @@ Dashboard de observabilidad que monitorea en tiempo real la disponibilidad y el 
 
 Mini ITSM para soporte de aplicaciones: priorización, SLA, escalamiento automático N1 → N2 → N3 y trazabilidad de incidentes.
 
-<img src="assets/tech/csharp.svg" alt="C#" height="22"> <img src="assets/tech/asp-net-core.svg" alt="ASP.NET Core" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22">
+<img src="assets/tech/csharp.svg" alt="C#" height="22"> <img src="assets/tech/asp-net-core.svg" alt="ASP.NET Core" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Azure Container Apps · [🔗 Demo](https://gestorincidentesti.livelywater-fe29fe0b.australiaeast.azurecontainerapps.io/) · [📖 Manual](https://github.com/lariasca1994/GestorincidentesTI/blob/main/docs/MANUAL.md)
 
@@ -220,7 +221,7 @@ Automatiza la búsqueda de empleo de lunes a viernes: recolecta ofertas de cuatr
 
 Gestor de tareas con carga de archivos, procesamiento con pandas y generación de reportes y analítica en tiempo real.
 
-<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22">
+<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Google Cloud Run · [🔗 Demo](https://taskflow-812302804238.us-east4.run.app/) · [📖 Manual](https://github.com/lariasca1994/taskflow/blob/main/docs/MANUAL.md)
 
@@ -233,7 +234,7 @@ Gestor de tareas con carga de archivos, procesamiento con pandas y generación d
 
 Análisis y modelos predictivos de cuatro loterías colombianas (una principal con balota adicional, su segunda oportunidad, una de cinco números y una de colores). Recolecta resultados y premios, demuestra con backtesting *walk-forward* que los números no se pueden predecir y predice lo que sí: venta estimada, probabilidad de ganador del premio mayor y valor esperado del boleto. Envía un resumen diario por correo.
 
-<img src="assets/tech/javascript.svg" alt="JavaScript" height="22"> <img src="assets/tech/nodejs.svg" alt="Node.js" height="22"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="22"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="22">
+<img src="assets/tech/javascript.svg" alt="JavaScript" height="22"> <img src="assets/tech/nodejs.svg" alt="Node.js" height="22"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="22"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Render + GitHub Actions · [🔗 Demo](https://lottery-ai-app-cawi.onrender.com)
 
@@ -244,7 +245,7 @@ Análisis y modelos predictivos de cuatro loterías colombianas (una principal c
 
 Motor de control de calidad para procesos de afiliación: validación de reglas de negocio y seguimiento de inconsistencias.
 
-<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/mysql.svg" alt="MySQL" height="22">
+<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/mysql.svg" alt="MySQL" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Azure Container Apps · [🔗 Demo](https://calidad-afiliaciones.blueocean-86680030.eastus.azurecontainerapps.io/) · [📖 Manual](https://github.com/lariasca1994/calidad-afiliaciones/blob/main/docs/MANUAL.md)
 
@@ -264,7 +265,7 @@ Motor de control de calidad para procesos de afiliación: validación de reglas 
 
 Gestor de presupuesto personal: ingresos y gastos por categoría, plan 50/30/20 y dashboard con gráficas, con dos versiones idénticas sobre la misma base Oracle —web con FastAPI, instalable como app (PWA), y escritorio en Java Swing como ejecutable de Windows con actualización automática—. Resúmenes por correo cada viernes y cada día 29, verificación en dos pasos obligatoria (app autenticadora o código por correo) compartida, con códigos de respaldo, ingreso con llaves de acceso (Windows Hello, huella o PIN), y reglas y auditoría en procedimientos almacenados.
 
-<img src="assets/tech/java-swing.svg" alt="Java Swing" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22">
+<img src="assets/tech/java-swing.svg" alt="Java Swing" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Google Cloud Run · [🔗 Demo web](https://prpagos-web-1087929107584.us-east4.run.app) · [💻 Descarga escritorio](https://github.com/lariasca1994/PRPagos/releases/latest) · [📖 Manual web](https://github.com/lariasca1994/PRPagos/blob/main/docs/MANUAL-WEB.md) · [📖 Manual escritorio](https://github.com/lariasca1994/PRPagos/blob/main/docs/MANUAL-ESCRITORIO.md)
 
@@ -275,7 +276,7 @@ Gestor de presupuesto personal: ingresos y gastos por categoría, plan 50/30/20 
 
 Coordina reuniones entre varias personas: cada usuario registra su disponibilidad (con recurrencia RRULE) y sus reglas de horario; el motor propone los 3 mejores huecos comunes y avisa por correo a los participantes. Incluye autenticación y roles.
 
-<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/mysql-heatwave.svg" alt="MySQL HeatWave" height="22"> <img src="assets/tech/oracle-cloud.svg" alt="Oracle Cloud" height="22">
+<img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/mysql-heatwave.svg" alt="MySQL HeatWave" height="22"> <img src="assets/tech/oracle-cloud.svg" alt="Oracle Cloud" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Vercel + Render + OCI · [🔗 Demo](https://motor-horarios-oci.vercel.app) · [📖 Manual](https://github.com/lariasca1994/motor-horarios-oci/blob/main/docs/MANUAL.md)
 
@@ -288,7 +289,7 @@ Coordina reuniones entre varias personas: cada usuario registra su disponibilida
 
 Plataforma de alquiler de vivienda con mensajería en tiempo real entre arrendadores e inquilinos e ilustraciones generadas automáticamente para cada inmueble sin foto. Backend unificado en REST, GraphQL y WebSockets.
 
-<img src="assets/tech/nestjs.svg" alt="NestJS" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22">
+<img src="assets/tech/nestjs.svg" alt="NestJS" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Vercel + Render · [🔗 Demo](https://colombia-tech2.vercel.app/) · [📖 Manual](https://github.com/lariasca1994/ColombiaTech2/blob/main/docs/MANUAL.md)
 
@@ -299,7 +300,7 @@ Plataforma de alquiler de vivienda con mensajería en tiempo real entre arrendad
 
 Sistema de reservas para un centro de convenciones: catálogo de escenarios, calendario de disponibilidad y panel administrativo.
 
-<img src="assets/tech/php.svg" alt="PHP" height="22"> <img src="assets/tech/laravel.svg" alt="Laravel" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22">
+<img src="assets/tech/php.svg" alt="PHP" height="22"> <img src="assets/tech/laravel.svg" alt="Laravel" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
 ☁️ Azure Container Apps · [🔗 Demo](https://reservas-corferias.blueocean-86680030.eastus.azurecontainerapps.io/) · [📖 Manual](https://github.com/lariasca1994/reservas-corferias/blob/main/docs/MANUAL.md)
 

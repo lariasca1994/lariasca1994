@@ -28,6 +28,7 @@ const luisFA: Profesional = {
     "Nov 2025 · Ingeniería de Sistemas (Universidad EAN)",
   ],
   certificaciones: [
+    "2026 · Despliegue de Aplicaciones y Servicios en Contenedores Docker (SENA)",
     "2026 · Software Testing and Automation (Coursera)",
     "2026 · Connecting MongoDB to Python (Mongo University)",
     "2024 · AWS Academy Cloud Foundations (AWS Academy)",

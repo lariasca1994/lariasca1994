@@ -256,11 +256,11 @@ Motor de control de calidad para procesos de afiliación: validación de reglas 
 
 **⚫ [Comparador de bases de datos](https://generador-consultas-multimotor.amplify.app)**
 
-Convierte una pregunta en lenguaje natural en la consulta equivalente para seis motores (PostgreSQL, MySQL, SQL Server, Oracle, MongoDB y DynamoDB), la valida como solo lectura, la ejecuta en los seis a la vez y compara los resultados celda por celda. Verificación en dos pasos obligatoria (TOTP), rol de administración que solo gestiona cuentas y app instalable con pantalla sin conexión.
+Convierte una petición en cualquier idioma, o una consulta ya escrita, en la consulta equivalente para seis motores (PostgreSQL, MySQL, SQL Server, Oracle, MongoDB y DynamoDB); revisa y corrige consultas, las valida como solo lectura, las ejecuta en los seis a la vez, compara los resultados celda por celda y envía una copia por correo o Telegram. Verificación en dos pasos obligatoria (TOTP), rol de administración que solo gestiona cuentas y app instalable con pantalla sin conexión.
 
 <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="22"> <img src="assets/tech/mysql-heatwave.svg" alt="MySQL HeatWave" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/dynamodb.svg" alt="DynamoDB" height="22"> <img src="assets/tech/gemini.svg" alt="Gemini" height="22">
 
-☁️ AWS Amplify · Oracle Cloud · Azure · MongoDB Atlas · [🔗 Demo](https://generador-consultas-multimotor.amplify.app)
+☁️ AWS Amplify · Oracle Cloud · Azure · MongoDB Atlas · [🔗 Demo](https://generador-consultas-multimotor.amplify.app) · [📖 Manual](https://generador-consultas-multimotor.amplify.app/manual)
 
 </td>
 <td width="50%"></td>

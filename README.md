@@ -121,7 +121,7 @@ El proyecto que integra todo el portafolio en un solo sistema: los expositores r
 
 ## 🗂️ Proyectos por área
 
-> Los otros 14 proyectos del portafolio (17 en total con los tres destacados), organizados igual que en mi [sitio web](https://lariasca1994.github.io/PWDC/#proyectos). El color indica el motor de base de datos: 🔴 Oracle · 🟢 MongoDB · 🔵 PostgreSQL · 🔷 Azure SQL · 🟠 MySQL / estático · 🟣 DynamoDB · ⚪ Google Sheets.
+> Los otros 15 proyectos del portafolio (18 en total con los tres destacados), organizados igual que en mi [sitio web](https://lariasca1994.github.io/PWDC/#proyectos). El color indica el motor de base de datos: 🔴 Oracle · 🟢 MongoDB · 🔵 PostgreSQL · 🔷 Azure SQL · 🟠 MySQL / estático · 🟣 DynamoDB · ⚪ Google Sheets · ⚫ varios motores.
 
 ### 🧪 QA y pruebas
 
@@ -250,6 +250,20 @@ Motor de control de calidad para procesos de afiliación: validación de reglas 
 ☁️ Azure Container Apps · [🔗 Demo](https://calidad-afiliaciones.blueocean-86680030.eastus.azurecontainerapps.io/) · [📖 Manual](https://github.com/lariasca1994/calidad-afiliaciones/blob/main/docs/MANUAL.md)
 
 </td>
+</tr>
+<tr>
+<td width="50%">
+
+**⚫ [Generador de consultas multimotor](https://generador-consultas-multimotor.amplify.app)** <sub>(repositorio privado: se muestra la demo)</sub>
+
+Convierte una pregunta en lenguaje natural en la consulta equivalente para seis motores (PostgreSQL, MySQL, SQL Server, Oracle, MongoDB y DynamoDB), la valida como solo lectura, la ejecuta en los seis a la vez y compara los resultados celda por celda. Verificación en dos pasos obligatoria (TOTP), rol de administración que solo gestiona cuentas y app instalable con pantalla sin conexión.
+
+<img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="22"> <img src="assets/tech/mysql-heatwave.svg" alt="MySQL HeatWave" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/dynamodb.svg" alt="DynamoDB" height="22"> <img src="assets/tech/gemini.svg" alt="Gemini" height="22">
+
+☁️ AWS Amplify · Oracle Cloud · Azure · MongoDB Atlas · [🔗 Demo](https://generador-consultas-multimotor.amplify.app)
+
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 

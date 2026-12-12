@@ -364,7 +364,7 @@ Todos los proyectos de este portafolio se monitorean en tiempo real: disponibili
 > Aplicaciones, APIs y proyectos de automatización desplegados en plataformas cloud.
 
 <p align="center">
-  <img src="assets/ecosistema.svg" alt="Ecosistema de despliegue: desde el perfil salen flujos hacia siete plataformas cloud (AWS, Azure, Google Cloud Run, Oracle Cloud, Render, Vercel y GitHub Pages); cada una agrupa las tarjetas de sus proyectos con su tecnología, los probados por el Panel de pruebas automatizadas llevan una marca azul, y abajo aparecen los proyectos destacados: QALabSPBVI, que usa siete plataformas a la vez; SysPulse, la plataforma de operaciones TI, y ExpoNexo, el recinto de ferias con cuatro servicios en seis plataformas; a la derecha, el generador de consultas multimotor en AWS Amplify con bases en Oracle Cloud, Azure y MongoDB Atlas" width="100%">
+  <img src="assets/ecosistema.svg" alt="Ecosistema de despliegue: desde el perfil salen flujos hacia siete plataformas cloud (AWS, Azure, Google Cloud Run, Oracle Cloud, Render, Vercel y GitHub Pages); cada una agrupa las tarjetas de sus proyectos con su tecnología, los probados por el Panel de pruebas automatizadas llevan una marca azul, y abajo aparecen los proyectos destacados: QALabSPBVI, que usa siete plataformas a la vez; SysPulse, la plataforma de operaciones TI, y ExpoNexo, el recinto de ferias con cuatro servicios en seis plataformas; junto a ellos, en la franja de proyectos multinube, el generador de consultas multimotor (AWS Amplify, Oracle Cloud, Azure, MongoDB Atlas y Gemini)" width="100%">
 </p>
 
 <sub>

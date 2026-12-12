@@ -131,7 +131,7 @@ El proyecto que integra todo el portafolio en un solo sistema: los expositores r
 <tr>
 <td width="50%">
 
-**🟣 [Panel de pruebas automatizadas](https://d4i3vsgw7xwmh.cloudfront.net)** <sub>(repositorio privado: se muestra el panel público)</sub>
+**🟣 [Panel de pruebas automatizadas](https://d4i3vsgw7xwmh.cloudfront.net)**
 
 Suite de pruebas E2E automatizada que corre de lunes a viernes a las 11:30 en GitHub Actions contra 13 proyectos desplegados de este portafolio (login fallido y flujo positivo), sube la evidencia (capturas) a Cloudinary y los resultados a DynamoDB, y envía un correo de resumen — con panel de evidencia en vivo. Se despliega sola en cada push con GitHub Actions (OIDC, sin llaves de AWS) y limpia cada semana la evidencia de más de 15 días.
 
@@ -254,7 +254,7 @@ Motor de control de calidad para procesos de afiliación: validación de reglas 
 <tr>
 <td width="50%">
 
-**⚫ [Comparador de bases de datos](https://generador-consultas-multimotor.amplify.app)** <sub>(repositorio privado: se muestra la demo)</sub>
+**⚫ [Comparador de bases de datos](https://generador-consultas-multimotor.amplify.app)**
 
 Convierte una pregunta en lenguaje natural en la consulta equivalente para seis motores (PostgreSQL, MySQL, SQL Server, Oracle, MongoDB y DynamoDB), la valida como solo lectura, la ejecuta en los seis a la vez y compara los resultados celda por celda. Verificación en dos pasos obligatoria (TOTP), rol de administración que solo gestiona cuentas y app instalable con pantalla sin conexión.
 

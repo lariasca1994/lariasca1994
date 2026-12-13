@@ -260,7 +260,7 @@ Convierte una petición en cualquier idioma, o una consulta ya escrita, en la co
 
 <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="22"> <img src="assets/tech/mysql-heatwave.svg" alt="MySQL HeatWave" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/dynamodb.svg" alt="DynamoDB" height="22"> <img src="assets/tech/gemini.svg" alt="Gemini" height="22">
 
-☁️ AWS Amplify · Oracle Cloud · Azure · MongoDB Atlas · [🔗 Demo](https://generador-consultas-multimotor.amplify.app) · [📖 Manual](https://generador-consultas-multimotor.amplify.app/manual)
+☁️ AWS Amplify · Oracle Cloud · Azure · MongoDB Atlas · [🔗 Demo](https://generador-consultas-multimotor.amplify.app) · [📖 Manual](https://github.com/lariasca1994/comparador-bases-de-datos/blob/main/docs/MANUAL.md)
 
 </td>
 <td width="50%"></td>

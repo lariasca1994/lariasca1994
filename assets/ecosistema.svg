@@ -17,8 +17,8 @@
 <rect x="1098" y="103" width="175.8" height="24" rx="12" fill="#0078D4"/><text x="1185.9" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">Azure · Container Apps</text>
 <rect x="30" y="410" width="370" height="218" rx="22" fill="#E5E7EB" fill-opacity=".07" stroke="#E5E7EB" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="7 6"/>
 <rect x="48" y="398" width="141.3" height="24" rx="12" fill="#E5E7EB"/><text x="118.65" y="414" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0A1020">Vercel · Frontend</text>
-<rect x="1080" y="410" width="370" height="218" rx="22" fill="#4285F4" fill-opacity=".07" stroke="#4285F4" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="7 6"/>
-<rect x="1098" y="398" width="188" height="24" rx="12" fill="#4285F4"/><text x="1192" y="414" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">Google Cloud · Run + VM</text>
+<rect x="1080" y="410" width="370" height="218" rx="22" fill="#E5E7EB" fill-opacity=".07" stroke="#E5E7EB" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="7 6"/>
+<rect x="1098" y="398" width="200" height="24" rx="12" fill="#E5E7EB"/><text x="1198" y="414" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0A1020">Vercel + GitHub Actions</text>
 <rect x="30" y="705" width="370" height="282" rx="22" fill="#46E3B7" fill-opacity=".07" stroke="#46E3B7" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="7 6"/>
 <rect x="48" y="693" width="134.4" height="24" rx="12" fill="#46E3B7"/><text x="115.2" y="709" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0B2B24">Render · Backend</text>
 <rect x="1080" y="705" width="370" height="154" rx="22" fill="#C74634" fill-opacity=".07" stroke="#C74634" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="7 6"/>
@@ -60,17 +60,17 @@
 <g filter="url(#sh)"><rect x="50" y="558" width="330" height="52" rx="16" fill="#162033" stroke="#E5E7EB" stroke-width="2"/><circle cx="77" cy="584" r="16" fill="#E5E7EB"/><g transform="translate(77,584)" fill="none" stroke="#0A1020" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="-10" y="-8" width="20" height="16" rx="3"/><path d="M-10,-3.2 h20"/></g></g>
 <text x="102" y="581" font-size="13.5" font-weight="700" fill="#F1F5F9">Monitor de disponibilidad · UI</text>
 <text x="102" y="597" font-size="11" fill="#94A3B8">React · dashboard</text>
-<g filter="url(#sh)"><rect x="1100" y="430" width="330" height="52" rx="16" fill="#162033" stroke="#4285F4" stroke-width="2"/><circle cx="1127" cy="456" r="16" fill="#4285F4"/><g transform="translate(1127,456)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M-4,-9 c-4,0 -4,2 -4,5 c0,3 -2,4 -3,4 c1,0 3,1 3,4 c0,3 0,5 4,5 M4,-9 c4,0 4,2 4,5 c0,3 2,4 3,4 c-1,0 -3,1 -3,4 c0,3 0,5 -4,5"/></g></g>
+<g filter="url(#sh)"><rect x="1100" y="430" width="330" height="52" rx="16" fill="#162033" stroke="#E5E7EB" stroke-width="2"/><circle cx="1127" cy="456" r="16" fill="#E5E7EB"/><g transform="translate(1127,456)" fill="none" stroke="#0A1020" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M-4,-9 c-4,0 -4,2 -4,5 c0,3 -2,4 -3,4 c1,0 3,1 3,4 c0,3 0,5 4,5 M4,-9 c4,0 4,2 4,5 c0,3 2,4 3,4 c-1,0 -3,1 -3,4 c0,3 0,5 -4,5"/></g></g>
 <text x="1152" y="453" font-size="13.5" font-weight="700" fill="#F1F5F9">Simulador de pagos</text>
 <text x="1152" y="469" font-size="11" fill="#94A3B8">FastAPI · Oracle DB</text>
 <circle cx="1408" cy="456" r="10" fill="#2563EB" stroke="#BFDBFE" stroke-width="1.5"/><path d="M1403.5,456 l3.2,3.4 l5.8,-6.6" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-<g filter="url(#sh)"><rect x="1100" y="494" width="330" height="52" rx="16" fill="#162033" stroke="#4285F4" stroke-width="2"/><circle cx="1127" cy="520" r="16" fill="#4285F4"/><g transform="translate(1127,520)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="-8" y="-10" width="16" height="20" rx="2"/><path d="M-4,-4 h8 M-4,0 h8 M-4,4 h5"/></g></g>
+<g filter="url(#sh)"><rect x="1100" y="494" width="330" height="52" rx="16" fill="#162033" stroke="#E5E7EB" stroke-width="2"/><circle cx="1127" cy="520" r="16" fill="#E5E7EB"/><g transform="translate(1127,520)" fill="none" stroke="#0A1020" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="-8" y="-10" width="16" height="20" rx="2"/><path d="M-4,-4 h8 M-4,0 h8 M-4,4 h5"/></g></g>
 <text x="1152" y="517" font-size="13.5" font-weight="700" fill="#F1F5F9">Gestor de tareas</text>
 <text x="1152" y="533" font-size="11" fill="#94A3B8">FastAPI · MongoDB</text>
 <circle cx="1408" cy="520" r="10" fill="#2563EB" stroke="#BFDBFE" stroke-width="1.5"/><path d="M1403.5,520 l3.2,3.4 l5.8,-6.6" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-<g filter="url(#sh)"><rect x="1100" y="558" width="330" height="52" rx="16" fill="#162033" stroke="#4285F4" stroke-width="2"/><circle cx="1127" cy="584" r="16" fill="#4285F4"/><g transform="translate(1127,584)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-5" width="18" height="13" rx="2"/><path d="M-4,-5 v-3 h8 v3 M-9,1 h18"/></g></g>
+<g filter="url(#sh)"><rect x="1100" y="558" width="330" height="52" rx="16" fill="#162033" stroke="#8250DF" stroke-width="2"/><circle cx="1127" cy="584" r="16" fill="#8250DF"/><g transform="translate(1127,584)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-5" width="18" height="13" rx="2"/><path d="M-4,-5 v-3 h8 v3 M-9,1 h18"/></g></g>
 <text x="1152" y="581" font-size="13.5" font-weight="700" fill="#F1F5F9">Automatización de búsqueda laboral</text>
-<text x="1152" y="597" font-size="11" fill="#94A3B8">n8n · Gemini · Google Sheets · VM</text>
+<text x="1152" y="597" font-size="11" fill="#94A3B8">n8n · Gemini · Google Sheets · GitHub Actions</text>
 <g filter="url(#sh)"><rect x="50" y="725" width="330" height="52" rx="16" fill="#162033" stroke="#46E3B7" stroke-width="2"/><circle cx="77" cy="751" r="16" fill="#46E3B7"/><g transform="translate(77,751)" fill="none" stroke="#0A1020" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M-9,7 l6,-6 l4,4 l8,-10"/><path d="M4,-5 h5 v5"/></g></g>
 <text x="102" y="748" font-size="13.5" font-weight="700" fill="#F1F5F9">Analítica y pronósticos de sorteos</text>
 <text x="102" y="764" font-size="11" fill="#94A3B8">Node.js · PostgreSQL · GitHub Actions</text>
@@ -109,7 +109,7 @@
 <path d="M875,566 C977.5,566 977.5,782 1080,782" fill="none" stroke="#7C8BA1" stroke-width="2.2" stroke-opacity=".9" marker-end="url(#fl)"/>
 <circle r="2.6" fill="#7C8BA1"><animateMotion dur="2.7s" repeatCount="indefinite" path="M875,566 C977.5,566 977.5,782 1080,782"/></circle>
 <g transform="translate(1090,1376)"><rect width="112" height="40" rx="12" fill="#162033" stroke="#26324A"/><text x="56" y="18" text-anchor="middle" font-size="15" font-weight="800" fill="#F1F5F9">18</text><text x="56" y="32" text-anchor="middle" font-size="9.5" fill="#94A3B8">proyectos</text></g>
-<g transform="translate(1210,1376)"><rect width="112" height="40" rx="12" fill="#162033" stroke="#26324A"/><text x="56" y="18" text-anchor="middle" font-size="15" font-weight="800" fill="#F1F5F9">7</text><text x="56" y="32" text-anchor="middle" font-size="9.5" fill="#94A3B8">plataformas</text></g>
+<g transform="translate(1210,1376)"><rect width="112" height="40" rx="12" fill="#162033" stroke="#26324A"/><text x="56" y="18" text-anchor="middle" font-size="15" font-weight="800" fill="#F1F5F9">6</text><text x="56" y="32" text-anchor="middle" font-size="9.5" fill="#94A3B8">plataformas</text></g>
 <g transform="translate(1330,1376)"><rect width="112" height="40" rx="12" fill="#162033" stroke="#26324A"/><text x="56" y="18" text-anchor="middle" font-size="15" font-weight="800" fill="#F1F5F9">14</text><text x="56" y="32" text-anchor="middle" font-size="9.5" fill="#94A3B8">con pruebas E2E</text></g>
 <rect x="453.2" y="318.6" width="83.1" height="20" rx="10" fill="#0F172A" stroke="#7C8BA1" stroke-opacity=".7"/><text x="494.8" y="332.4" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E2E8F0">3 proyectos</text>
 <rect x="943.7" y="318.6" width="83.1" height="20" rx="10" fill="#0F172A" stroke="#7C8BA1" stroke-opacity=".7"/><text x="985.2" y="332.4" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E2E8F0">3 proyectos</text>
@@ -119,7 +119,7 @@
 <rect x="928.4" y="680.1" width="113.6" height="20" rx="10" fill="#0F172A" stroke="#7C8BA1" stroke-opacity=".7"/><text x="985.2" y="693.9" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E2E8F0">2 bases de datos</text>
 <path d="M740,566 C740,800 740,800 740,1024" fill="none" stroke="#7C8BA1" stroke-width="2.2" stroke-opacity=".9" marker-end="url(#fl)"/>
 <circle r="2.6" fill="#7C8BA1"><animateMotion dur="2.8s" repeatCount="indefinite" path="M740,566 C740,800 740,800 740,1024"/></circle>
-<rect x="690" y="786" width="100" height="20" rx="10" fill="#0F172A" stroke="#7C8BA1" stroke-opacity=".7"/><text x="740" y="799.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E2E8F0">7 plataformas</text>
+<rect x="690" y="786" width="100" height="20" rx="10" fill="#0F172A" stroke="#7C8BA1" stroke-opacity=".7"/><text x="740" y="799.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E2E8F0">6 plataformas</text>
 <rect x="30" y="1040" width="1420" height="300" rx="22" fill="#F5B301" fill-opacity=".07" stroke="#F5B301" stroke-opacity=".7" stroke-width="1.6" stroke-dasharray="7 6"/>
 <rect x="48" y="1028" width="180" height="24" rx="12" fill="#F5B301"/><text x="138" y="1044" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F1600">★ Proyectos multinube</text>
 <g transform="translate(-410,198)">
@@ -156,10 +156,9 @@
 <text x="524" y="1188" font-size="11" fill="#94A3B8">Recinto de ferias: stands, pagos QR, entradas, agenda B2B y soporte · 4 servicios por eventos</text>
 <rect x="476.0" y="1210" width="56.4" height="22" rx="11" fill="#71717A" fill-opacity=".18" stroke="#71717A" stroke-width="1.2"/><text x="504.2" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">Vercel</text>
 <rect x="540.4" y="1210" width="50.0" height="22" rx="11" fill="#0078D4" fill-opacity=".18" stroke="#0078D4" stroke-width="1.2"/><text x="565.4" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">Azure</text>
-<rect x="598.4" y="1210" width="75.6" height="22" rx="11" fill="#4285F4" fill-opacity=".18" stroke="#4285F4" stroke-width="1.2"/><text x="636.2" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">Cloud Run</text>
-<rect x="682.0" y="1210" width="37.2" height="22" rx="11" fill="#FF9900" fill-opacity=".18" stroke="#FF9900" stroke-width="1.2"/><text x="700.6" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">AWS</text>
-<rect x="727.2" y="1210" width="94.8" height="22" rx="11" fill="#C74634" fill-opacity=".18" stroke="#C74634" stroke-width="1.2"/><text x="774.6" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">Oracle Cloud</text>
-<rect x="830.0" y="1210" width="101.2" height="22" rx="11" fill="#13AA52" fill-opacity=".18" stroke="#13AA52" stroke-width="1.2"/><text x="880.6" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">MongoDB Atlas</text>
+<rect x="598.4" y="1210" width="37.2" height="22" rx="11" fill="#FF9900" fill-opacity=".18" stroke="#FF9900" stroke-width="1.2"/><text x="617.0" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">AWS</text>
+<rect x="643.6" y="1210" width="94.8" height="22" rx="11" fill="#C74634" fill-opacity=".18" stroke="#C74634" stroke-width="1.2"/><text x="691.0" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">Oracle Cloud</text>
+<rect x="746.4" y="1210" width="101.2" height="22" rx="11" fill="#13AA52" fill-opacity=".18" stroke="#13AA52" stroke-width="1.2"/><text x="797.0" y="1225" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">MongoDB Atlas</text>
 <circle cx="1114" cy="1170" r="10" fill="#2563EB" stroke="#BFDBFE" stroke-width="1.5"/><path d="M1109.5,1170 l3.2,3.4 l5.8,-6.6" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g filter="url(#sh)"><rect x="748" y="1194" width="684" height="112" rx="14" fill="#111C30" stroke="#FF9900" stroke-opacity=".9" stroke-width="1.8"/></g>

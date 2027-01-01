@@ -111,7 +111,7 @@ El proyecto que integra todo el portafolio en un solo sistema: los expositores r
 
 <img src="assets/tech/react.svg" alt="React" height="22"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="22"> <img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/spring-boot.svg" alt="Spring Boot" height="22"> <img src="assets/tech/asp-net-core.svg" alt="ASP.NET Core" height="22"> <img src="assets/tech/azure-sql.svg" alt="Azure SQL" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
-☁️ Vercel · Azure Container Apps · Google Cloud Run · AWS Lambda · Oracle Cloud · MongoDB Atlas · [🔗 Demo](https://exponexo-portal.vercel.app) · [📖 Manual](https://github.com/lariasca1994/exponexo/blob/main/docs/MANUAL.md)
+☁️ Vercel · Azure Container Apps · AWS Lambda · Oracle Cloud · MongoDB Atlas · [🔗 Demo](https://exponexo-portal.vercel.app) · [📖 Manual](https://github.com/lariasca1994/exponexo/blob/main/docs/MANUAL.md)
 
 </td>
 </tr>
@@ -212,7 +212,7 @@ Automatiza la búsqueda de empleo de lunes a viernes: recolecta ofertas de cuatr
 
 <img src="assets/tech/n8n.svg" alt="n8n" height="22"> <img src="assets/tech/gemini.svg" alt="Gemini" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22"> <img src="assets/tech/google-sheets.svg" alt="Google Sheets" height="22"> <img src="assets/tech/telegram.svg" alt="Telegram" height="22">
 
-☁️ Google Cloud (VM) · [📖 Manual](https://github.com/lariasca1994/job-search-automation/blob/main/docs/MANUAL.md)
+☁️ GitHub Actions · [📖 Manual](https://github.com/lariasca1994/job-search-automation/blob/main/docs/MANUAL.md)
 
 </td>
 <td width="50%">
@@ -223,7 +223,7 @@ Gestor de tareas con carga de archivos, procesamiento con pandas y generación d
 
 <img src="assets/tech/python.svg" alt="Python" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/mongodb.svg" alt="MongoDB" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
-☁️ Google Cloud Run · [🔗 Demo](https://taskflow-812302804238.us-east4.run.app/) · [📖 Manual](https://github.com/lariasca1994/taskflow/blob/main/docs/MANUAL.md)
+☁️ Vercel · [🔗 Demo](https://gestor-de-tareas-lfa.vercel.app/) · [📖 Manual](https://github.com/lariasca1994/taskflow/blob/main/docs/MANUAL.md)
 
 </td>
 </tr>
@@ -281,7 +281,7 @@ Gestor de presupuesto personal: ingresos y gastos por categoría, plan 50/30/20 
 
 <img src="assets/tech/java-swing.svg" alt="Java Swing" height="22"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tech/oracle-db.svg" alt="Oracle DB" height="22"> <img src="assets/tech/docker.svg" alt="Docker" height="22">
 
-☁️ Google Cloud Run · [🔗 Demo web](https://prpagos-web-1087929107584.us-east4.run.app) · [💻 Descarga escritorio](https://github.com/lariasca1994/PRPagos/releases/latest) · [📖 Manual web](https://github.com/lariasca1994/PRPagos/blob/main/docs/MANUAL-WEB.md) · [📖 Manual escritorio](https://github.com/lariasca1994/PRPagos/blob/main/docs/MANUAL-ESCRITORIO.md)
+☁️ Vercel · [🔗 Demo web](https://prpagos.vercel.app) · [💻 Descarga escritorio](https://github.com/lariasca1994/PRPagos/releases/latest) · [📖 Manual web](https://github.com/lariasca1994/PRPagos/blob/main/docs/MANUAL-WEB.md) · [📖 Manual escritorio](https://github.com/lariasca1994/PRPagos/blob/main/docs/MANUAL-ESCRITORIO.md)
 
 </td>
 <td width="50%">
@@ -364,11 +364,11 @@ Todos los proyectos de este portafolio se monitorean en tiempo real: disponibili
 > Aplicaciones, APIs y proyectos de automatización desplegados en plataformas cloud.
 
 <p align="center">
-  <img src="assets/ecosistema.svg" alt="Ecosistema de despliegue: desde el perfil salen flujos hacia siete plataformas cloud (AWS, Azure, Google Cloud Run, Oracle Cloud, Render, Vercel y GitHub Pages); cada una agrupa las tarjetas de sus proyectos con su tecnología y los probados por el Panel de pruebas automatizadas llevan una marca azul. Abajo, la franja de proyectos multinube: Laboratorio de pagos inmediatos, Monitoreo e incidentes TI, Plataforma de ferias y eventos y Comparador de bases de datos" width="100%">
+  <img src="assets/ecosistema.svg" alt="Ecosistema de despliegue: desde el perfil salen flujos hacia seis plataformas cloud (AWS, Azure, Oracle Cloud, Render, Vercel y GitHub Pages); cada una agrupa las tarjetas de sus proyectos con su tecnología y los probados por el Panel de pruebas automatizadas llevan una marca azul. Abajo, la franja de proyectos multinube: Laboratorio de pagos inmediatos, Monitoreo e incidentes TI, Plataforma de ferias y eventos y Comparador de bases de datos" width="100%">
 </p>
 
 <sub>
-Cada proyecto tiene el color de la plataforma donde está desplegado: 🟧 AWS · 🔷 Azure Container Apps · 🔵 Google Cloud Run · 🔴 Oracle Cloud (OCI) · 🟢 Render · ⚫ Vercel · 🟣 GitHub Pages. Los que tienen ✔ se prueban automáticamente con el Panel de pruebas automatizadas.
+Cada proyecto tiene el color de la plataforma donde está desplegado: 🟧 AWS · 🔷 Azure Container Apps · 🔴 Oracle Cloud (OCI) · 🟢 Render · ⚫ Vercel · 🟣 GitHub Pages. Los que tienen ✔ se prueban automáticamente con el Panel de pruebas automatizadas.
 </sub>
 
 ---
